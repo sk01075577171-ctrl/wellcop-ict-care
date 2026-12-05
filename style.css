@@ -136,7 +136,8 @@ tbody tr:last-child td{border-bottom:0}
 
 .faq{display:grid;gap:10px}
 .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 14px rgba(33,71,96,.04)}
-.faq-item summary{cursor:pointer;list-style:none;padding:16px 44px 16px 18px;font-weight:700;font-size:15px;color:#20394c;position:relative}
+.faq-item summary{cursor:pointer;list-style:none;display:block;padding:16px 44px 16px 18px;font-weight:700;font-size:15px;color:#20394c;position:relative}
+.faq-item summary::marker{content:""}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:20px;font-weight:600;color:var(--orange)}
 .faq-item[open] summary:after{content:"−"}
