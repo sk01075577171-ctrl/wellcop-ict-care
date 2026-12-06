@@ -27,8 +27,7 @@ p{margin:0 0 12px}
 .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .bar{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;flex:none}
-.brand .logo{width:46px;height:46px;object-fit:contain;mix-blend-mode:multiply}
-.brand .wordmark{height:24px;width:auto;object-fit:contain;mix-blend-mode:multiply}
+.brand .logo{width:46px;height:46px;object-fit:contain}
 .brand-sub{font-size:14px;font-weight:700;color:#33495c;border-left:1px solid #d5dee5;padding-left:10px;white-space:nowrap}
 .nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
 .nav a{color:#4d6172;text-decoration:none;font-weight:600;font-size:14px;padding:8px 10px;border-radius:8px}
@@ -123,8 +122,7 @@ tbody tr:last-child td{border-bottom:0}
 .site-footer{max-width:1120px;margin:36px auto 0;padding:26px 24px 46px;border-top:1px solid #dde6ec;color:#5a6d7d;font-size:13px;display:grid;grid-template-columns:auto 1fr 1.4fr;gap:26px;align-items:start}
 .site-footer b{color:#294256;font-size:15px}
 .site-footer p{margin:4px 0;line-height:1.7}
-.site-footer .flogo{width:38px;height:38px;object-fit:contain;mix-blend-mode:multiply}
-.site-footer .fword{height:20px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-left:6px}
+.site-footer .flogo{width:38px;height:38px;object-fit:contain}
 .legal p{font-size:12.5px;color:#6a7c8b}
 
 .urgent{margin-top:20px;background:#fff5ec;border:1px solid #f2d5bf;border-left:4px solid var(--orange);border-radius:14px;padding:16px 18px}
@@ -157,7 +155,6 @@ tbody tr:last-child td{border-bottom:0}
   .bar{padding:11px 16px;gap:10px}
   .brand-sub{display:none}
   .brand .logo{width:38px;height:38px}
-  .brand .wordmark{height:20px}
   .tel{font-size:12.5px;padding:9px 12px}
   main{padding:20px 16px 10px}
   .hero h1{font-size:24px}
